@@ -110,11 +110,11 @@ test('contact: the quote form is the first content after the page heading', asyn
   expect(order).toEqual(['heading', 'form'])
 })
 
-test('contact: links preselect the service and the customer type, and the demo sends nothing', async ({ page }) => {
+test('contact: links preselect the service and the customer type, and the demo sends nothing', async ({ page, baseURL }) => {
   const errors = trackErrors(page)
   const external: string[] = []
   page.on('request', (r) => {
-    if (!r.url().startsWith('http://127.0.0.1')) external.push(r.url())
+    if (new URL(r.url()).origin !== new URL(baseURL!).origin) external.push(r.url())
   })
   await page.goto(url('/yhteystiedot?palvelu=ilmanvaihto&asiakas=taloyhtio#lomake'))
   await ready(page)

@@ -10,8 +10,8 @@ continue from this file alone._
 | Package | apollo |
 | Languages | fi |
 | Mode | demo |
-| Repository | `lvi-jomutek-demo` (see Deployment) |
-| Live demo | see Deployment |
+| Repository | https://github.com/samijturunen01/lvi-jomutek-demo |
+| Live demo | https://samijturunen01.github.io/lvi-jomutek-demo/ |
 | Starter | Hades Design Technical Starter v2.4.1 (`package.json → hadesStarter`), initialised 2026-12-08 |
 
 ## Project-specific requirements and user instructions
@@ -81,11 +81,11 @@ Company logo and photos authorized by the user (Prompt §8). Third-party brand l
 
 ## Testing status
 
-See the final handover in the conversation / Deployment section (updated after `npm run validate`).
+8.12.2026: `npm run validate` green – lint, typecheck, 150 unit tests, build (11 routes + 404), check-dist 0 errors/0 warnings, check-secrets clean, Playwright 135 passed / 7 skipped (desktop, mobile, production-preview). Live site (LIVE_URL) desktop + mobile: all tests pass after fixing the origin check in the demo-form test.
 
 ## Deployment
 
-_(updated at deployment)_
+Deployed 8.12.2026 via GitHub Actions (Pages source: workflow, `DEPLOY_ENABLED=true`). Demo is `noindex, nofollow`; "Konseptidemo" in the footer only.
 
 ## Next recommended action
 
