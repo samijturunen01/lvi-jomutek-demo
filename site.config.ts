@@ -114,31 +114,31 @@ export const site = {
   locales: ['fi'],
   deployment: {
     repository: 'lvi-jomutek-demo',
-    githubOwner: '',
+    githubOwner: 'samijturunen01',
     productionUrl: '',
   },
   business: {
-    legalName: '',
-    businessId: '',
-    phone: '',
-    email: '',
-    address: { street: '', postalCode: '', city: '', country: 'FI' },
-    areaServed: [],
-    sameAs: [],
-    schemaType: 'LocalBusiness',
+    legalName: 'LVI Jomutek Oy',
+    businessId: '2708898-9',
+    phone: '020 741 1140',
+    email: 'info@lvijomutek.com',
+    address: { street: 'Avainkuja 1', postalCode: '80100', city: 'Joensuu', country: 'FI' },
+    areaServed: ['Joensuu', 'Pohjois-Karjala', 'Itä-Suomi'],
+    sameAs: ['https://www.facebook.com/profile.php?id=100092394734870', 'https://www.linkedin.com/company/lvi-jomutek-oy/'],
+    schemaType: 'HVACBusiness',
   },
   seo: {
     titleTemplate: '%s | LVI Jomutek Oy',
-    ogImage: '',
-    ogImageAlt: '',
+    ogImage: 'og.jpg',
+    ogImageAlt: 'LVI Jomutek Oy – talotekniikka Joensuusta. Kuvassa yrityksen toteuttama tekninen tila putkistoineen.',
   },
   forms: {
     captchaAction: 'contact',
   },
   privacy: {
-    updated: '2026-12-03',
+    updated: '2026-12-08',
     retention: {},
-    embeds: [],
+    embeds: ['google-maps'],
   },
   integrations: {
     analytics: { selected: false, provider: 'ga4' },
@@ -146,6 +146,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: [],
+    preloadFonts: ['exo-2-latin-wght-normal', 'figtree-latin-wght-normal'],
   },
 } satisfies SiteConfig as SiteConfig

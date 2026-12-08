@@ -1,1 +1,278 @@
-{}
+{
+  "tekninen-tila": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600,
+      2000
+    ],
+    "fallback": 960
+  },
+  "lampokeskus": {
+    "width": 1280,
+    "height": 961,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "iv-kanavisto": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600,
+      2000
+    ],
+    "fallback": 960
+  },
+  "ilp-sisayksikko": {
+    "width": 900,
+    "height": 1600,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  },
+  "peltipaja-kone": {
+    "width": 1280,
+    "height": 960,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "peltipaja-iv-osa": {
+    "width": 900,
+    "height": 1600,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  },
+  "toimitila-ilmakuva": {
+    "width": 1600,
+    "height": 1374,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600
+    ],
+    "fallback": 960
+  },
+  "toimitila-panorama": {
+    "width": 2000,
+    "height": 689,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600,
+      2000
+    ],
+    "fallback": 960
+  },
+  "ref-rusta": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "ref-helsingfors": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "ref-artesaani": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "ref-rauhalinna": {
+    "width": 900,
+    "height": 1040,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  },
+  "ref-onttola": {
+    "width": 1280,
+    "height": 591,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "ref-retailpark": {
+    "width": 1280,
+    "height": 480,
+    "widths": [
+      480,
+      720,
+      960,
+      1280
+    ],
+    "fallback": 960
+  },
+  "ref-kettuvaarantie": {
+    "width": 900,
+    "height": 422,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  },
+  "hlo-jouko": {
+    "width": 640,
+    "height": 640,
+    "widths": [
+      240,
+      400,
+      640
+    ],
+    "fallback": 640
+  },
+  "hlo-pasi": {
+    "width": 640,
+    "height": 640,
+    "widths": [
+      240,
+      400,
+      640
+    ],
+    "fallback": 640
+  },
+  "hlo-janne": {
+    "width": 400,
+    "height": 400,
+    "widths": [
+      240,
+      400
+    ],
+    "fallback": 400
+  },
+  "hlo-matias": {
+    "width": 640,
+    "height": 640,
+    "widths": [
+      240,
+      400,
+      640
+    ],
+    "fallback": 640
+  },
+  "hlo-eetu": {
+    "width": 640,
+    "height": 640,
+    "widths": [
+      240,
+      400,
+      640
+    ],
+    "fallback": 640
+  },
+  "iv-laitteet-lavoilla": {
+    "width": 900,
+    "height": 664,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  },
+  "huuva-runko": {
+    "width": 800,
+    "height": 1064,
+    "widths": [
+      400,
+      640,
+      800
+    ],
+    "fallback": 800
+  },
+  "huuva-lamelli": {
+    "width": 900,
+    "height": 719,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  },
+  "kaaritty-laite": {
+    "width": 605,
+    "height": 1064,
+    "widths": [
+      400,
+      605
+    ],
+    "fallback": 605
+  },
+  "iv-osat-pihalla": {
+    "width": 900,
+    "height": 668,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  },
+  "kyltti-portilla": {
+    "width": 900,
+    "height": 675,
+    "widths": [
+      400,
+      640,
+      900
+    ],
+    "fallback": 900
+  }
+}
